@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <title>Min hemsida</title>
+</head>
+<body>
+    <h1>Välkommen</h1>
+
+    <ul>
+        <li><a href="https://example.com">Länk 1</a></li>
+        <li><a href="https://example.org">Länk 2</a></li>
+        <li><a href="https://example.net">Länk 3</a></li>
+    </ul>
+</body>
+</html>
